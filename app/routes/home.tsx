@@ -1,3 +1,4 @@
+import Navbar from "components/Navbar";
 import type { Route } from "./+types/home";
 
 export function meta({}: Route.MetaArgs) {
@@ -8,6 +9,11 @@ export function meta({}: Route.MetaArgs) {
 }
 
 export default function Home() {
-  return <h1 className="text-3xl font-bold underline">Welcome to React Router!</h1>
-  
+  return( 
+    <div className="home">
+      <Navbar />
+      <h1>Home</h1>
+    </div>
+)
+
 }
